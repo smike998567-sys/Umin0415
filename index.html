@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>認識賽德克族：勇士與織女的傳說</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;700&display=swap');
+        
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background-color: #f4f1ea;
+            color: #3e2723;
+        }
+
+        .seediq-red { color: #b71c1c; }
+        .seediq-bg-red { background-color: #b71c1c; }
+        .pattern-bg {
+            background-image: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M20 0l20 20-20 20L0 20z' fill='%23b71c1c' fill-opacity='0.05' fill-rule='evenodd'/%3E%3C/svg%3E");
+        }
+        
+        .tab-content { display: none; }
+        .tab-content.active { display: block; }
+        
+        .card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body class="pattern-bg min-h-screen">
+
+    <!-- Header -->
+    <header class="seediq-bg-red text-white py-12 px-6 text-center shadow-lg">
+        <h1 class="text-4xl md:text-6xl font-bold mb-4">認識賽德克族 Seediq</h1>
+        <p class="text-xl opacity-90 italic">「真正的賽德克，是守護部落、傳承智慧的人。」</p>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 bg-white shadow-md z-50 overflow-x-auto">
+        <div class="flex justify-center min-w-max p-2">
+            <button onclick="showTab('intro')" class="tab-btn px-6 py-3 font-bold border-b-4 border-transparent hover:text-red-700 active-tab" id="btn-intro">民族概覽</button>
+            <button onclick="showTab('culture')" class="tab-btn px-6 py-3 font-bold border-b-4 border-transparent hover:text-red-700" id="btn-culture">文化特色</button>
+            <button onclick="showTab('spirit')" class="tab-btn px-6 py-3 font-bold border-b-4 border-transparent hover:text-red-700" id="btn-spirit">Gaya 精神</button>
+            <button onclick="showTab('history')" class="tab-btn px-6 py-3 font-bold border-b-4 border-transparent hover:text-red-700" id="btn-history">重大歷史</button>
+        </div>
+    </nav>
+
+    <main class="max-w-6xl mx-auto p-6 mt-8">
+        
+        <!-- Tab: Intro -->
+        <section id="intro" class="tab-content active space-y-8 animate-fade-in">
+            <div class="grid md:grid-cols-2 gap-8 items-center">
+                <div>
+                    <h2 class="text-3xl font-bold seediq-red mb-4">民族起源與分佈</h2>
+                    <p class="text-lg leading-relaxed mb-4">
+                        賽德克族（Seediq）原被歸類為泰雅族，於 2008 年正式認名為台灣第 14 個原住民族。其主要居住在南投縣仁愛鄉，並有部分移居至花蓮縣。
+                    </p>
+                    <div class="bg-white p-4 rounded-lg shadow-sm border-l-4 border-red-700">
+                        <h3 class="font-bold text-lg mb-2">三大方言群：</h3>
+                        <ul class="list-disc list-inside">
+                            <li>德克達雅群 (Tgdaya)</li>
+                            <li>都達群 (Toda)</li>
+                            <li>德路固群 (Truku)</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="rounded-xl overflow-hidden shadow-2xl">
+                    <div class="bg-gray-200 h-64 flex items-center justify-center italic text-gray-500">
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab: Culture -->
+        <section id="culture" class="tab-content space-y-8">
+            <h2 class="text-3xl font-bold seediq-red text-center mb-8">獨特的文化印記</h2>
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Tatoo -->
+                <div class="card bg-white p-6 rounded-xl shadow-md border-t-8 border-red-700">
+                    <h3 class="text-xl font-bold mb-3">文面文化 (Tminun)</h3>
+                    <p class="text-gray-700">
+                        賽德克族的文面象徵「成年」與「責任」。男子需具備狩獵與護衛部落的能力；女子則需具備精湛的織布技術。這也是通往彩虹橋（靈魂歸宿）的通行證。
+                    </p>
+                </div>
+                <!-- Weaving -->
+                <div class="card bg-white p-6 rounded-xl shadow-md border-t-8 border-red-700">
+                    <h3 class="text-xl font-bold mb-3">織布工藝</h3>
+                    <p class="text-gray-700">
+                        「不會織布的女人，不能文面。」賽德克女子以苧麻為材，運用精細的挑織技術，創作出充滿菱形圖騰（象徵祖靈之眼）的紅色祭袍。
+                    </p>
+                </div>
+                <!-- Hunting -->
+                <div class="card bg-white p-6 rounded-xl shadow-md border-t-8 border-red-700">
+                    <h3 class="text-xl font-bold mb-3">出草與狩獵</h3>
+                    <p class="text-gray-700">
+                        狩獵是男人的天職。出草（首級獵取）在古代並非單純暴力，而是為了解決爭端、證明清白或求取神靈護祐的宗教行為。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab: Spirit -->
+        <section id="spirit" class="tab-content">
+            <div class="bg-red-900 text-white p-8 rounded-3xl shadow-2xl">
+                <h2 class="text-4xl font-bold mb-6 text-center">Gaya：生命的律法</h2>
+                <p class="text-xl text-center max-w-3xl mx-auto mb-8">
+                    Gaya 是賽德克族社會的運作核心，它是「祖訓」、「規範」、「習俗」與「信仰」的總和。
+                </p>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
+                        <h4 class="text-2xl font-bold mb-2">社會約束</h4>
+                        <p>族人必須遵守 Gaya，否則會遭到祖靈（Utux）的懲罰，導致歉收或災厄。這建立了一個極度自律且互助的社會。</p>
+                    </div>
+                    <div class="bg-white/10 p-6 rounded-lg backdrop-blur-sm">
+                        <h4 class="text-2xl font-bold mb-2">彩虹橋傳說</h4>
+                        <p>死後靈魂必須通過「彩虹橋」，橋頭有審判。只有守法、英勇的男人與勤勞的女人才能平安渡過，與祖靈團聚。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tab: History -->
+        <section id="history" class="tab-content">
+            <h2 class="text-3xl font-bold seediq-red mb-6">悲壯的歷史記憶</h2>
+            <div class="relative border-l-4 border-red-700 ml-4 pl-8 space-y-12">
+                <div class="relative">
+                    <div class="absolute -left-12 top-0 w-8 h-8 bg-red-700 rounded-full border-4 border-white"></div>
+                    <h3 class="text-2xl font-bold">1930年：霧社事件</h3>
+                    <p class="text-gray-700 mt-2">
+                        由莫那·魯道 (Mona Rudao) 領導，因不滿日本殖民政府的長期壓迫與文化剝削，於霧社公學校運動會發起反抗。這是台灣日治時期最著名的原住民武裝起義。
+                    </p>
+                </div>
+                <div class="relative">
+                    <div class="absolute -left-12 top-0 w-8 h-8 bg-red-700 rounded-full border-4 border-white"></div>
+                    <h3 class="text-2xl font-bold">1931年：第二次霧社事件</h3>
+                    <p class="text-gray-700 mt-2">
+                        餘生族人被安置在收容所時，遭到與日軍合作的其他群落襲擊。最終倖存者被強制遷往「川中島」（今仁愛鄉清流部落）。
+                    </p>
+                </div>
+                <div class="relative">
+                    <div class="absolute -left-12 top-0 w-8 h-8 bg-red-700 rounded-full border-4 border-white"></div>
+                    <h3 class="text-2xl font-bold">2008年：民族正名</h3>
+                    <p class="text-gray-700 mt-2">
+                        經過長期的努力，賽德克族終於從泰雅族中獨立出來，正式獲得官方承認，恢復民族尊嚴。
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Interactive Component -->
+    <div class="max-w-4xl mx-auto p-6">
+        <div class="bg-white rounded-2xl p-8 shadow-xl border-2 border-red-100">
+            <h3 class="text-2xl font-bold mb-4 text-center">測測看：你是哪一類賽德克精神？</h3>
+            <div id="quiz-container">
+                <p id="question" class="text-lg mb-6 text-center">當部落面臨困境時，你會怎麼做？</p>
+                <div class="grid gap-4">
+                    <button onclick="quiz(1)" class="p-4 bg-gray-50 hover:bg-red-50 border rounded-xl text-left transition-colors">A. 拿著弓箭，站在第一線守護部落的安全。</button>
+                    <button onclick="quiz(2)" class="p-4 bg-gray-50 hover:bg-red-50 border rounded-xl text-left transition-colors">B. 指導年輕人祖靈的規範，確保傳統不被遺忘。</button>
+                    <button onclick="quiz(3)" class="p-4 bg-gray-50 hover:bg-red-50 border rounded-xl text-left transition-colors">C. 辛勤織布或耕作，確保家人的生活無憂。</button>
+                </div>
+            </div>
+            <div id="result" class="hidden text-center">
+                <h4 id="result-title" class="text-3xl font-bold seediq-red mb-4"></h4>
+                <p id="result-desc" class="text-lg text-gray-700 mb-6"></p>
+                <button onclick="resetQuiz()" class="text-red-700 font-bold underline">重新測試</button>
+            </div>
+        </div>
+    </div>
+
+    <footer class="mt-20 py-10 bg-gray-800 text-white text-center">
+        <p>© 2024 賽德克文化數位導覽 | 願祖靈守護這片土地</p>
+    </footer>
+
+    <script>
+        function showTab(tabId) {
+            // Hide all
+            document.querySelectorAll('.tab-content').forEach(tab => {
+                tab.classList.remove('active');
+            });
+            // Show target
+            document.getElementById(tabId).classList.add('active');
+            
+            // Update buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('border-red-700', 'text-red-700');
+            });
+            document.getElementById('btn-' + tabId).classList.add('border-red-700', 'text-red-700');
+        }
+
+        // Initialize active tab
+        showTab('intro');
+
+        function quiz(choice) {
+            const container = document.getElementById('quiz-container');
+            const result = document.getElementById('result');
+            const rTitle = document.getElementById('result-title');
+            const rDesc = document.getElementById('result-desc');
+
+            container.classList.add('hidden');
+            result.classList.remove('hidden');
+
+            if (choice === 1) {
+                rTitle.innerText = "你是「英勇的獵人」";
+                rDesc.innerText = "就像烏敏與莫那魯道一樣，你擁有無畏的勇氣與正義感，是部落最堅實的護盾。";
+            } else if (choice === 2) {
+                rTitle.innerText = "你是「智慧的教育家」";
+                rDesc.innerText = "你重視 Gaya 與傳統，你是連接祖靈與未來的橋樑，傳承部落的生命智慧。";
+            } else {
+                rTitle.innerText = "你是「勤勞的傳承者」";
+                rDesc.innerText = "你用雙手編織希望，照顧家庭與土地。在賽德克文化中，穩定的後援是民族延續的關鍵。";
+            }
+        }
+
+        function resetQuiz() {
+            document.getElementById('quiz-container').classList.remove('hidden');
+            document.getElementById('result').classList.add('hidden');
+        }
+    </script>
+</body>
+</html>
